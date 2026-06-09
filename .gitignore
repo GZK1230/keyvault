@@ -2,6 +2,9 @@ node_modules/
 .DS_Store
 dist/
 build/
+release/
+src-tauri/target/
+src-tauri/gen/
 .env
 .env.local
 *.log
@@ -11,3 +14,5 @@ __pycache__/
 *.pyc
 .next/
 coverage/
+.qoder/
+.trae/
